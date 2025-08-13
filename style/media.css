@@ -1,0 +1,158 @@
+@media screen and (min-width:640px) {
+    .sm-100{
+        width:100%;
+    }
+    .sm-50{
+        width:50%;
+    }
+    .sm-33{
+        width:33.3333%;
+    }
+    .sm-25{
+        width:25%;
+    }
+    .sm-16{
+        width:16.6666%;
+    }
+    .about-caption a{
+        padding:20px 20px;
+        display:block;
+        margin-bottom: 20px;
+    }
+    .stastics .item{
+        margin:15px;
+    }
+    .icons li{
+        padding:1px;
+    }
+    .about .container{
+        flex-direction: column;
+        gap:5%;
+    }
+    .about-list{
+        flex-direction: column;
+        gap:5%;
+    }
+    .name-email {
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.card {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width:75%;
+}
+.card::after{
+    right:55%;
+}
+}
+@media screen and (min-width:768px) {
+    .md-100{
+        width:100%;
+    }
+    .md-75{
+        width:75%;
+    }
+    .md-60{
+        width:60%;
+    }
+    .md-50{
+        width:50%;
+    }
+    .md-40{
+        width:40%;
+    }
+    .md-33{
+        width:33.3333%;
+    }
+    .md-25{
+        width:25%;
+    }
+    .md-16{
+        width:16.6666%;
+    }
+    .icons li{
+        padding:5px;
+    }
+    .about .container{
+        flex-direction: row;
+        gap:0;
+    }
+    .about-list{
+        flex-direction: row;
+        gap:0;
+    }
+    .name-email {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.card {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: stretch;
+    width:64%;
+}
+.card::after{
+    right:75%;
+}
+   
+}
+@media screen and (min-width:1024px) {
+    .lg-100{
+        width:100%;
+    }
+    .lg-60{
+        width:60%;
+    }
+    .lg-50{
+        width:50%;
+    }
+    .lg-45{
+        width:45%
+    }
+    .lg-40{
+        width:40%;
+    }
+    .lg-30{
+        width:30%;
+    }
+    .lg-25{
+        width:25%;
+    }
+    .lg-16{
+        width:16.6666%;
+    }
+    .lg-15{
+        width:15%;
+    }
+    .about-caption a{
+        padding:12px 28px;
+    display:inline-block;}
+     
+}
+@media screen and (min-width:1280px){
+    .xlg-100{
+        width:100%;
+    }
+    .xlg-80{
+        width:80%;
+    }
+    .xlg-50{
+        width:50%;
+    }
+    .xlg-33{
+        width:33.3333%;
+    }
+    .xlg-25{
+        width:25%;
+    }
+    .xlg-16{
+        width:16.6666%;
+    }
+    .xlg-15{
+        width:15;
+    }
+}
